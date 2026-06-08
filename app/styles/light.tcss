@@ -1,1 +1,322 @@
-/* Light theme */
+/* ── ShellStat Light Theme ────────────────────────────── */
+/* Clean, professional light mode                         */
+/* ────────────────────────────────────────────────────── */
+
+Screen {
+    background: #F6F8FA;
+}
+
+/* ── Header ──────────────────────────────────────────── */
+Header {
+    background: #FFFFFF;
+    color: #1F2328;
+    text-style: bold;
+    padding: 0 2;
+    border-bottom: solid #D0D7DE;
+}
+
+/* ── Footer ──────────────────────────────────────────── */
+Footer {
+    background: #FFFFFF;
+    color: #656D76;
+    padding: 0 2;
+    border-top: solid #D0D7DE;
+}
+
+/* ── Tabs ────────────────────────────────────────────── */
+TabbedContent {
+    background: #F6F8FA;
+}
+
+TabbedContent > TabPane {
+    background: #F6F8FA;
+}
+
+TabbedContent > TabPane > * {
+    background: #F6F8FA;
+    color: #1F2328;
+}
+
+TabbedContent > .tabbed-content--tabs {
+    background: #FFFFFF;
+    border-bottom: solid #D0D7DE;
+}
+
+TabbedContent Tab {
+    background: #FFFFFF;
+    color: #656D76;
+    padding: 1 3;
+    text-style: bold;
+}
+
+TabbedContent Tab:hover {
+    background: #F6F8FA;
+    color: #1F2328;
+}
+
+TabbedContent Tab.--active {
+    background: #F6F8FA;
+    color: #0969DA;
+    text-style: bold;
+}
+
+/* ── DataTable ───────────────────────────────────────── */
+DataTable {
+    background: #F6F8FA;
+    color: #1F2328;
+    border: none;
+}
+
+DataTable > .datatable--header {
+    background: #FFFFFF;
+    color: #0969DA;
+    text-style: bold;
+    border-bottom: solid #D0D7DE;
+}
+
+DataTable > .datatable--header:hover {
+    background: #F6F8FA;
+}
+
+DataTable > .datatable--cursor {
+    background: #DDF4FF;
+}
+
+DataTable > .datatable--odd-row {
+    background: #F6F8FA;
+}
+
+DataTable > .datatable--even-row {
+    background: #FFFFFF;
+}
+
+/* ── Input ───────────────────────────────────────────── */
+Input {
+    background: #FFFFFF;
+    color: #1F2328;
+    border: solid #D0D7DE;
+    padding: 1 2;
+}
+
+Input:focus {
+    border: tall #0969DA;
+}
+
+Input.-invalid {
+    border: tall #CF222E;
+}
+
+/* ── Buttons ─────────────────────────────────────────── */
+Button {
+    background: #F6F8FA;
+    color: #1F2328;
+    border: solid #D0D7DE;
+    padding: 1 3;
+    min-width: 10;
+}
+
+Button:hover {
+    background: #E8ECF0;
+}
+
+Button.primary {
+    background: #0969DA;
+    color: #FFFFFF;
+    text-style: bold;
+    border: none;
+}
+
+Button.primary:hover {
+    background: #0550AE;
+}
+
+Button.success {
+    background: #1A7F37;
+    color: #FFFFFF;
+    text-style: bold;
+    border: none;
+}
+
+Button.success:hover {
+    background: #2DA44E;
+}
+
+Button.error {
+    background: #CF222E;
+    color: #FFFFFF;
+    text-style: bold;
+    border: none;
+}
+
+Button.error:hover {
+    background: #A40E26;
+}
+
+/* ── Select / Dropdown ───────────────────────────────── */
+Select {
+    background: #FFFFFF;
+    color: #1F2328;
+    border: solid #D0D7DE;
+}
+
+Select:focus {
+    border: tall #0969DA;
+}
+
+Select > .select--label {
+    color: #656D76;
+}
+
+/* ── Static Text / Labels ────────────────────────────── */
+Static {
+    background: transparent;
+    color: #1F2328;
+}
+
+Static.muted {
+    color: #656D76;
+}
+
+Static.accent {
+    color: #0969DA;
+}
+
+Static.success {
+    color: #1A7F37;
+}
+
+Static.error {
+    color: #CF222E;
+}
+
+/* ── ListView ────────────────────────────────────────── */
+ListView {
+    background: #F6F8FA;
+    color: #1F2328;
+    border: none;
+}
+
+ListView > ListItem {
+    background: #FFFFFF;
+    padding: 1 2;
+}
+
+ListView > ListItem:hover {
+    background: #F6F8FA;
+}
+
+ListView > ListItem.--highlight {
+    background: #DDF4FF;
+}
+
+/* ── Switch / Toggle ─────────────────────────────────── */
+Switch {
+    color: #0969DA;
+}
+
+Switch.-off {
+    color: #8C959F;
+}
+
+/* ── Tree / DirectoryTree ────────────────────────────── */
+Tree {
+    background: #F6F8FA;
+    color: #1F2328;
+    border: none;
+}
+
+Tree > .tree--label {
+    padding: 0 1;
+}
+
+Tree > .tree--highlight {
+    background: #DDF4FF;
+}
+
+/* ── Scrollbar ───────────────────────────────────────── */
+Scrollbar {
+    background: #F6F8FA;
+}
+
+Scrollbar > .scrollbar--bar {
+    background: #D0D7DE;
+}
+
+Scrollbar > .scrollbar--grabber {
+    background: #8C959F;
+}
+
+Scrollbar > .scrollbar--grabber:hover {
+    background: #0969DA;
+}
+
+/* ── Progress Bar ────────────────────────────────────── */
+ProgressBar {
+    background: #D0D7DE;
+    color: #0969DA;
+}
+
+ProgressBar > .progress--bar {
+    background: #0969DA;
+}
+
+/* ── Notification / Toast ────────────────────────────── */
+Notification {
+    background: #FFFFFF;
+    color: #1F2328;
+    border: tall #0969DA;
+    padding: 1 2;
+}
+
+Notification.warning {
+    border: tall #BF4D00;
+}
+
+Notification.error {
+    border: tall #CF222E;
+}
+
+Notification.success {
+    border: tall #1A7F37;
+}
+
+/* ── Modal / Dialog ──────────────────────────────────── */
+ModalScreen {
+    background: rgba(0, 0, 0, 0.15);
+}
+
+/* ── RadioSet / RadioButton ──────────────────────────── */
+RadioSet {
+    background: #FFFFFF;
+    border: solid #D0D7DE;
+}
+
+RadioButton {
+    padding: 0 1;
+}
+
+RadioButton:hover {
+    background: #F6F8FA;
+}
+
+RadioButton.-selected {
+    color: #0969DA;
+}
+
+/* ── RichLog ─────────────────────────────────────────── */
+RichLog {
+    background: #F6F8FA;
+    color: #1F2328;
+    border: none;
+}
+
+/* ── Horizontal / Vertical Rule ──────────────────────── */
+HorizontalRule {
+    color: #D0D7DE;
+}
+
+/* ── Label ───────────────────────────────────────────── */
+Label {
+    color: #656D76;
+    padding: 0 0;
+}

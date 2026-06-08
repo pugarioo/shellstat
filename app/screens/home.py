@@ -1,5 +1,7 @@
-from textual.screen import Screen
+from textual.containers import Vertical
+from textual.widgets import Static
 
 
-class HomeScreen(Screen):
-    pass
+class HomeScreen(Vertical):
+    def compose(self):
+        yield Static("Home — File Picker", classes="accent")

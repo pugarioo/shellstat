@@ -1,5 +1,7 @@
-from textual.screen import Screen
+from textual.containers import Vertical
+from textual.widgets import Static
 
 
-class ChartsScreen(Screen):
-    pass
+class ChartsScreen(Vertical):
+    def compose(self):
+        yield Static("Charts — Visualizations", classes="accent")

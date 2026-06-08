@@ -9,3 +9,5 @@ build/
 .vscode/
 .idea/
 *.snap
+.~lock.*#
+SRS.md

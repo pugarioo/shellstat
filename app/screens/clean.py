@@ -1,5 +1,7 @@
-from textual.screen import Screen
+from textual.containers import Vertical
+from textual.widgets import Static
 
 
-class CleanScreen(Screen):
-    pass
+class CleanScreen(Vertical):
+    def compose(self):
+        yield Static("Clean — Data Cleaning", classes="accent")

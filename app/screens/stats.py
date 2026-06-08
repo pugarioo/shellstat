@@ -1,5 +1,7 @@
-from textual.screen import Screen
+from textual.containers import Vertical
+from textual.widgets import Static
 
 
-class StatsScreen(Screen):
-    pass
+class StatsScreen(Vertical):
+    def compose(self):
+        yield Static("Statistics — Summary & Analysis", classes="accent")

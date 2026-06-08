@@ -1,5 +1,7 @@
-from textual.screen import Screen
+from textual.containers import Vertical
+from textual.widgets import Static
 
 
-class DataScreen(Screen):
-    pass
+class DataScreen(Vertical):
+    def compose(self):
+        yield Static("Data — Table Viewer", classes="accent")
